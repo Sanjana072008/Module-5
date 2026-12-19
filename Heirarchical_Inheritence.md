@@ -86,36 +86,8 @@ def displayPatient(self):
     print("Patient ID:", self.patient_id)
     
     print("Disease:", self.disease)
-Get user input for Employee
-emp_name = input("Enter employee name: ")
 
-emp_age = int(input("Enter employee age: "))
-
-emp_id = input("Enter employee ID: ")
-
-emp_dept = input("Enter department: ")
-
-emp = Employee()
-
-emp.getEmployeeDetails(emp_name, emp_age, emp_id, emp_dept)
-
-Get user input for Patient
-pat_name = input("\nEnter patient name: ")
-
-pat_age = int(input("Enter patient age: "))
-
-pat_id = input("Enter patient ID: ")
-
-pat_disease = input("Enter disease: ")
-
-pat = Patient()
-
-pat.getPatientDetails(pat_name, pat_age, pat_id, pat_disease)
-
-Display collected information
-emp.displayEmployee()
-
-pat.displayPatient()
     
 ## Sample Output
+<img width="357" height="565" alt="749482680-8dd49523-fae4-46ab-a061-f1c0e65abcfb" src="https://github.com/user-attachments/assets/f30f869d-ff18-44c9-8c71-9d03fa3802fb" />
 
